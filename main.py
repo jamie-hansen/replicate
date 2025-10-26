@@ -7,7 +7,7 @@ client = replicate.Client(api_token=token)
 
 # Example: run a small model test
 output = client.run(
-    "stability-ai/sdxl:8b9ab7...",
+    "stability-ai/sdxl:39ed52f2a78e934b3ba6e2a89f5b1c712de7dfea535525255b1aa35c5565e08b",
     input={"prompt": "a watercolor painting of a blue violin"}
 )
 
